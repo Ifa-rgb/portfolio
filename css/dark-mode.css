@@ -1,0 +1,221 @@
+/*===================================
+    Dark Mode Specific Styles
+===================================*/
+
+[data-theme="dark"] {
+    /* Enhanced Dark Mode Colors */
+    --primary-color: #0a84ff;
+    --secondary-color: #5e5ce0;
+    --accent-color: #ff375f;
+    --text-color: #f5f5f7;
+    --text-secondary: #98989d;
+    --background: #000000;
+    --background-secondary: #1c1c1e;
+    --card-bg: #1c1c1e;
+    --border-color: #38383a;
+    --nav-bg: rgba(0, 0, 0, 0.8);
+    --shadow-color: rgba(255, 255, 255, 0.1);
+    
+    /* Gradient colors for dark mode */
+    --gradient-start: #0a84ff;
+    --gradient-end: #5e5ce0;
+}
+
+/* Dark mode specific adjustments */
+[data-theme="dark"] .navbar {
+    border-bottom-color: var(--border-color);
+}
+
+[data-theme="dark"] .nav-menu {
+    background: var(--card-bg);
+}
+
+[data-theme="dark"] .project-card,
+[data-theme="dark"] .blog-card,
+[data-theme="dark"] .skill-category,
+[data-theme="dark"] .sidebar-widget {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .hero-badge {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .social-icon,
+[data-theme="dark"] .footer-social .social-link,
+[data-theme="dark"] .author-social a {
+    background: var(--background-secondary);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .social-icon:hover,
+[data-theme="dark"] .footer-social .social-link:hover,
+[data-theme="dark"] .author-social a:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+[data-theme="dark"] .contact-form input,
+[data-theme="dark"] .contact-form textarea,
+[data-theme="dark"] .newsletter-form input {
+    background: var(--background-secondary);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .contact-form input:focus,
+[data-theme="dark"] .contact-form textarea:focus,
+[data-theme="dark"] .newsletter-form input:focus {
+    border-color: var(--primary-color);
+}
+
+[data-theme="dark"] .modal-content {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .chatbot-container {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .chatbot-messages {
+    background: var(--background-secondary);
+}
+
+[data-theme="dark"] .bot-message .message-content {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .user-message .message-content {
+    background: var(--primary-color);
+}
+
+[data-theme="dark"] .chatbot-input {
+    border-top-color: var(--border-color);
+}
+
+[data-theme="dark"] .chatbot-input input {
+    background: var(--background-secondary);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .suggestion-btn {
+    background: var(--background-secondary);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .suggestion-btn:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+[data-theme="dark"] .gradient-orb,
+[data-theme="dark"] .gradient-orb-2 {
+    opacity: 0.05;
+}
+
+[data-theme="dark"] .image-glow {
+    opacity: 0.2;
+}
+
+[data-theme="dark"] .back-to-top {
+    background: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 15px rgba(10, 132, 255, 0.3);
+}
+
+[data-theme="dark"] .loading-screen {
+    background: var(--background);
+}
+
+[data-theme="dark"] .loader-circle {
+    border-color: var(--border-color);
+    border-top-color: var(--primary-color);
+}
+
+[data-theme="dark"] .floating-card {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+    backdrop-filter: blur(10px);
+}
+
+[data-theme="dark"] .progress-bar {
+    background: linear-gradient(90deg, var(--gradient-start), var(--gradient-end));
+}
+
+/* Dark mode scrollbar */
+[data-theme="dark"] ::-webkit-scrollbar {
+    width: 10px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: var(--background-secondary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 5px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-secondary);
+}
+
+/* Dark mode text selection */
+[data-theme="dark"] ::selection {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Dark mode image adjustments */
+[data-theme="dark"] img {
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+[data-theme="dark"] img:hover {
+    opacity: 1;
+}
+
+/* Dark mode button adjustments */
+[data-theme="dark"] .btn-outline {
+    border-color: var(--border-color);
+}
+
+[data-theme="dark"] .btn-outline:hover {
+    border-color: var(--primary-color);
+    background: transparent;
+}
+
+/* Dark mode card shadows */
+[data-theme="dark"] .project-card,
+[data-theme="dark"] .blog-card,
+[data-theme="dark"] .skill-category {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Dark mode transitions */
+[data-theme="dark"] * {
+    transition-property: background-color, border-color, color, box-shadow;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+}
+
+/* Dark mode specific animations */
+@keyframes darkGlow {
+    0%, 100% {
+        box-shadow: 0 0 5px var(--primary-color);
+    }
+    50% {
+        box-shadow: 0 0 20px var(--primary-color), 0 0 30px var(--secondary-color);
+    }
+}
+
+[data-theme="dark"] .glow-pulse {
+    animation: darkGlow 2s infinite;
+}
